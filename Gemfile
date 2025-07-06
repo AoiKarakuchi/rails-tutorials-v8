@@ -17,7 +17,7 @@ gem "stimulus-rails"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
 
-gem "sassc-rails", "~> 2.1", ">= 2.1.2"
+gem "dartsass-rails", "~> 0.5.1"
 gem "concurrent-ruby", "~> 1.3", ">= 1.3.5"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
