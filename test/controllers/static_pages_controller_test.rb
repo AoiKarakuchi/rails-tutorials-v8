@@ -8,13 +8,13 @@ class StaticPagesControllerTest < ActionDispatch::IntegrationTest
   test "should get root" do
     get root_url
     assert_response :success
-    assert_dom "title", "Home | #{@base_title}"
+    assert_dom "title", "#{@base_title}"
   end
 
   test "should get home" do
     get static_pages_home_url
     assert_response :success
-    assert_dom "title", "Home | #{@base_title}"
+    assert_dom "title", "#{@base_title}"
   end
 
   test "should get help" do
