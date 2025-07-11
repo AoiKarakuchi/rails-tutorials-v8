@@ -74,3 +74,5 @@ group :test do
   gem "guard", "~> 2.19", ">= 2.19.1"
   gem "guard-minitest", "~> 2.4", ">= 2.4.6"
 end
+
+gem "bootstrap", "~> 5.3", ">= 5.3.5"
