@@ -76,3 +76,7 @@ group :test do
 end
 
 gem "bootstrap", "~> 5.3", ">= 5.3.5"
+
+group :production do
+  gem "pg", "~> 1.5", ">= 1.5.9"
+end
