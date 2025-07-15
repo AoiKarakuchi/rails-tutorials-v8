@@ -14,23 +14,23 @@ $gray-medium-light: #eaeaea;
 // universal
 
 body {
-    padding-top: 5rem;
+  padding-top: 5rem;
 }
 
 section {
-    overflow: auto;
+  overflow: auto;
 }
 
 textarea {
-    resize: vertical;
+  resize: vertical;
 }
 
 .center {
-    padding: 3rem 1.5rem;
-    text-align: center;
-    h1 {
-        margin-bottom: 1rem;
-    }
+  padding: 3rem 1.5rem;
+  text-align: center;
+  h1 {
+    margin-bottom: 1rem;
+  }
 }
 
 /* typography */
@@ -103,6 +103,24 @@ footer {
   }
 }
 
+@media (max-width: 800px) {
+  footer {
+    small {
+      display: block;
+      float: none;
+      margin-bottom: 1em;
+    }
+    ul {
+      float: none;
+      padding: 0;
+      li {
+        float: none;
+        margin-left: 0;
+      }
+    }
+  }
+}
+
 // miscellaneous
 
 .debug_dump {
@@ -169,3 +187,8 @@ input {
     margin: 0 0 30px 0;
   }
 }
+
+// Dropdown menu
+// .dropdown-menu.active {
+//   display: block;
+// }
