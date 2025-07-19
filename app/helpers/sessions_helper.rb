@@ -2,7 +2,7 @@ module SessionsHelper
   # 渡されたユーザーでログインする
   def log_in(user)
     session[:user_id] = user.id
-    # session replay attack から保護する
+    # replay attack から保護する
     session[:session_token] = user.session_token
   end
 
@@ -29,6 +29,11 @@ module SessionsHelper
     end
   end
 
+  # 渡されたユーザーがcurrent userであればtrueを返す
+  def current_user?(user)
+    user &. == current_user
+  end
+
   # ユーザーがログインしていればtrue、その他ならfalseを返す
   def logged_in?
     !current_user.nil?
@@ -45,5 +50,10 @@ module SessionsHelper
     forget(current_user)
     reset_session
     @current_user = nil
+  end
+
+  # アクセスしようとしたURLを保存する
+  def store_location
+    session[:forwarding_url] = request.original_url if request.get?
   end
 end

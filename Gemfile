@@ -80,3 +80,9 @@ gem "bootstrap", "~> 5.3", ">= 5.3.5"
 group :production do
   gem "pg", "~> 1.5", ">= 1.5.9"
 end
+
+gem "faker", "~> 3.5", ">= 3.5.2"
+
+gem "will_paginate", "~> 4.0", ">= 4.0.1"
+
+gem "will_paginate-bootstrap-style", "~> 0.3.0"
