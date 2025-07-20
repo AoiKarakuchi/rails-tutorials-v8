@@ -41,7 +41,7 @@ class ValidLoginTest < ValidLogin
   test "redirect after login" do
     follow_redirect!
     assert_template "users/show"
-    assert_dom "a[href=?]", login_path, count: 0
+    assert_dom "a[href=?]", login_path, 0
     assert_dom "a[href=?]", logout_path
     assert_dom "a[href=?]", user_path(@user)
   end
@@ -64,8 +64,8 @@ class LogoutTest < Logout
   test "redirect after logout" do
     follow_redirect!
     assert_dom "a[href=?]", login_path
-    assert_dom "a[href=?]", logout_path, count: 0
-    assert_dom "a[href=?]", user_path(@user), count: 0
+    assert_dom "a[href=?]", logout_path, 0
+    assert_dom "a[href=?]", user_path(@user), 0
   end
 
   test "should still work after logout in second window" do
@@ -83,7 +83,6 @@ class RememberingTest < UsersLogin
   test "login without remembering" do
     # Cookieを保存してログイン
     log_in_as(@user, remember_me: "1")
-    delete logout_path
     # Cookieが削除されていることを検証してからログイン
     log_in_as(@user, remember_me: "0")
     assert cookies[:remember_token].blank?
