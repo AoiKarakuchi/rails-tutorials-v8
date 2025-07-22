@@ -13,6 +13,10 @@ class UsersProfileTest < ActionDispatch::IntegrationTest
     assert_dom "title", full_title(@user.name)
     assert_dom "h1", text: @user.name
     assert_dom "h1>img.gravatar"
+    assert_dom "a[href=?]", following_user_path(@user)
+    assert_match @user.following.count.to_s, response.body
+    assert_dom "a[href=?]", followers_user_path(@user)
+    assert_match @user.followers.count.to_s, response.body
     assert_match @user.microposts.count.to_s, response.body
     assert_dom "ul.pagination", 1
     @user.microposts.paginate(page: 1).each do |micropost|
