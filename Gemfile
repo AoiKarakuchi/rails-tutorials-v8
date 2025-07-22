@@ -79,6 +79,7 @@ gem "bootstrap", "~> 5.3", ">= 5.3.5"
 
 group :production do
   gem "pg", "~> 1.5", ">= 1.5.9"
+  gem "aws-sdk-s3", "~> 1.194", require: false
 end
 
 gem "faker", "~> 3.5", ">= 3.5.2"
@@ -86,3 +87,7 @@ gem "faker", "~> 3.5", ">= 3.5.2"
 gem "will_paginate", "~> 4.0", ">= 4.0.1"
 
 gem "will_paginate-bootstrap-style", "~> 0.3.0"
+
+gem "active_storage_validations", "~> 3.0", ">= 3.0.1"
+
+gem "image_processing", "~> 1.14"

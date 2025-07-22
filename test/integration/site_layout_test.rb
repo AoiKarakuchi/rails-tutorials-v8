@@ -36,7 +36,7 @@ class SiteLayoutTest < ActionDispatch::IntegrationTest
     assert_dom "a[href=?]", help_path
     assert_dom "a[href=?]", about_path
     assert_dom "a[href=?]", contact_path
-    assert_dom "a[href=?]", signup_path
+    assert_dom "a[href=?]", signup_path, 0
     assert_dom "a[href=?]", login_path, 0
     assert_dom "a[href=?]", users_path
     assert_dom "a[href=?]", user_path(@user)
