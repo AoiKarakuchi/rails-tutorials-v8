@@ -53,7 +53,7 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
 
-  gem "reline", "~> 0.6.1"
+  gem "reline", "~> 0.6.2"
 end
 
 group :development do
