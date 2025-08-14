@@ -10,7 +10,6 @@
 - **Rails 8.0** での実装（教材は Rails 7.1）
 - バージョン差異によるエラー修正（Gem の更新、記法変更）
 - Turbo / Hotwire の変更点に対応
-- PostgreSQL を使用
 - **Minitest ＋ Guard** による自動テスト実行（モデル・コントローラ・統合テスト）
 
 ---
@@ -25,9 +24,8 @@
 
 ## 🛠 使用技術
 
-- Ruby 3.x
+- Ruby 3.3
 - Rails 8.0
-- PostgreSQL
 - Turbo / Hotwire
 - Bootstrap 5
 - Minitest
@@ -39,8 +37,8 @@
 
 ```bash
 # リポジトリをクローン
-git clone https://github.com/あなたのユーザー名/rails-tutorial-v8.git
-cd rails-tutorial-v8
+git clone https://github.com/AoiKarakuchi/rails-tutorials-v8.git
+cd rails-tutorials-v8
 
 # 依存関係をインストール
 bundle install
