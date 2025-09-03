@@ -78,7 +78,7 @@ end
 gem "bootstrap", "~> 5.3", ">= 5.3.5"
 
 group :production do
-  gem "pg", "~> 1.5", ">= 1.5.9"
+  gem "pg", "~> 1.6"
   gem "aws-sdk-s3", "~> 1.194", require: false
 end
 
